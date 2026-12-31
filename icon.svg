@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mind the Dime icon">
+  <rect width="512" height="512" fill="#F7F2E7"/>
+  <g transform="rotate(-17 256 256)" fill="none" stroke-width="34" stroke-linecap="round">
+    <circle cx="256" cy="256" r="196" stroke="#1F4E8C" stroke-dasharray="440 792" stroke-dashoffset="-14"/>
+    <circle cx="256" cy="256" r="196" stroke="#B23A3A" stroke-dasharray="300 932" stroke-dashoffset="-494"/>
+    <circle cx="256" cy="256" r="196" stroke="#2F7A5B" stroke-dasharray="190 1042" stroke-dashoffset="-834"/>
+  </g>
+  <g stroke="#1F1A14" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M112 300 L156 316" fill="none"/>
+    <path d="M228 132 L118 300 L228 300 Z" fill="#FFFDF8"/>
+    <path d="M240 150 L296 168 L300 300 L240 300 Z" fill="#FFFDF8"/>
+    <path d="M312 124 L380 146 L396 300 L312 300 Z" fill="#FFFDF8"/>
+    <path d="M236 128 L236 314 M308 110 L308 314" fill="none"/>
+    <path d="M150 314 L392 314 Q384 350 350 358 L190 358 Q164 344 150 314 Z" fill="#7A4A24"/>
+  </g>
+  <path d="M140 384 Q176 372 212 384 T284 384 T356 384" fill="none" stroke="#1F4E8C" stroke-width="7" stroke-linecap="round"/>
+</svg>
