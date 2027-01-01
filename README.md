@@ -9,9 +9,15 @@ The landing, privacy policy, terms of service and support pages for Mind the Dim
 - Support URL: https://maxwarren22.github.io/mind-the-dime/support.html
 - Marketing URL: https://maxwarren22.github.io/mind-the-dime/
 
+## Languages
+
+English is at the top level. French, German, Japanese, Korean and Traditional Chinese are in `fr`, `de`, `ja`, `ko` and `zh-hant`, with the same four pages in each. For App Store Connect, add the folder to the links above, such as https://maxwarren22.github.io/mind-the-dime/ja/privacy.html
+
+When you change a page, change it in every folder. Button names match the app's own translations. The price is only on the English page, because it differs by country.
+
 ## When the app goes live
 
-Swap "Coming soon to the App Store" in index.html for the download button in the comment above it.
+Swap "Coming soon to the App Store" in each index.html for the download button in the comment above it.
 
 ## Keep it true
 
